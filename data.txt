@@ -1,0 +1,9 @@
+Hi my name is sri venkat i graduated from seshadri rao gudlavalleru engineering college.currently iam learning python fullstack at 10k coders.
+This is about Generators concept.
+Generators:
+    It is also an iterator these are written based on functions.
+    It uses function approach.
+    Syntax:
+    def funcName(optional parameter):
+        yield code 
+    It is a special type of iterator created using yield keyword.you don't have to __iter__() and __next__ in generator.Python creates them automatically when you pass yield keyword.
